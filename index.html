@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Pemba | Velas, guias, ervas e artigos de Umbanda e Candomblé</title>
+  <meta name="description" content="Velas, guias, ervas, defumação, imagens, roupas e atabaques para Umbanda e Candomblé. Monte o pedido no site e fale com a loja pelo WhatsApp.">
+  <!-- Protótipo: remova a linha abaixo quando o site for ao ar -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#14040a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Casa Pemba">
+  <meta property="og:description" content="O que o seu santo pede, a casa tem.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Figtree:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- Exu, Preto Velho e Oxalá são desenhados aqui (assets/js/entidades.js) -->
+<canvas id="palco" aria-hidden="true"></canvas>
+<!-- Vela que acompanha o mouse (assets/js/vela.js) -->
+<div id="clarao" aria-hidden="true"></div>
+<div id="vela" aria-hidden="true"></div>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Casa Pemba, início"><img src="assets/img/favicon.svg" alt="" width="38" height="38">Casa Pemba</a>
+    <nav id="menu" aria-label="Principal">
+      <a href="#prateleira">Produtos</a>
+      <a href="#guia">Monte sua guia</a>
+      <a href="#conversa">Atendimento</a>
+      <a href="#sexta">Sexta-feira</a>
+      <a href="#duvidas">Dúvidas</a>
+    </nav>
+    <a class="btn btn-p" href="#pedido">Fazer pedido</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<main id="conteudo">
+  <!-- Cada .vitrine com data-entidade é o lugar onde a figura se forma: exu | preto-velho | oxala
+       data-vela muda a cor da vela do mouse na seção: exu | almas | branca -->
+  <section class="noite hero" id="inicio" data-vela="exu">
+    <div class="wrap duas">
+      <div>
+        <h1>O que o seu santo pede, a casa tem</h1>
+        <p class="lead">Velas, guias, ervas, imagens e roupas para Umbanda e Candomblé. Faça a lista aqui e combine tudo com a loja pelo WhatsApp.</p>
+        <div class="acoes">
+          <a class="btn btn-p" href="#pedido">Montar meu pedido</a>
+          <a class="btn btn-s" href="#prateleira">Ver produtos</a>
+        </div>
+      </div>
+      <figure>
+        <div class="vitrine" data-entidade="exu"></div>
+        <figcaption><strong>Laroyê, Exu!</strong> Guardião dos caminhos, é saudado primeiro. Por isso abre o site.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="noite fundo2" id="prateleira" data-vela="exu">
+    <div class="wrap">
+      <div class="cabeca">
+        <h2>Na nossa prateleira</h2>
+        <div class="chips" role="group" aria-label="Filtrar produtos">
+          <button type="button" class="chip" data-f="todos" aria-pressed="true">Tudo</button>
+          <button type="button" class="chip" data-f="firmeza" aria-pressed="false">Firmeza e limpeza</button>
+          <button type="button" class="chip" data-f="altar" aria-pressed="false">Altar</button>
+          <button type="button" class="chip" data-f="corpo" aria-pressed="false">Para vestir</button>
+          <button type="button" class="chip" data-f="gira" aria-pressed="false">Para a gira</button>
+        </div>
+      </div>
+      <div class="prateleira">
+        <a class="prod" data-p="firmeza altar gira" data-produto="Velas" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g class="fogo"><path fill="#ffb52e" d="M30 30c6 8 6 16 0 18-6-2-6-10 0-18zM60 6c7 9 7 18 0 20-7-2-7-11 0-20zM90 38c6 8 6 16 0 18-6-2-6-10 0-18z"/></g><path fill="#f4f1ea" d="M48 30h24v90H48z"/><path fill="#d5182a" d="M20 52h20v68H20z"/><path fill="#2f6fd0" d="M80 60h20v60H80z"/><path fill="#fff" opacity=".3" d="M24 52h4v68h-4zM53 30h5v90h-5zM84 60h4v60h-4z"/></svg>
+          <h3>Velas</h3><p>Palito, sete dias e bicolor</p></a>
+        <a class="prod" data-p="corpo gira" data-produto="Guia ou fio de contas" href="#guia">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="none" stroke="#f4f1ea" stroke-width="10" stroke-linecap="round" stroke-dasharray=".1 10.500" d="M60 14C22 14 18 50 30 74c8 16 20 26 30 28 10-2 22-12 30-28 12-24 8-60-30-60z"/><path fill="none" stroke="#2f8ee0" stroke-width="10" stroke-linecap="round" stroke-dasharray=".1 31.400" d="M60 14C22 14 18 50 30 74c8 16 20 26 30 28 10-2 22-12 30-28 12-24 8-60-30-60z"/><path fill="#ffb52e" d="M53 100h14v20H53z"/></svg>
+          <h3>Guias</h3><p>Na cor da sua linha, sob medida</p></a>
+        <a class="prod" data-p="firmeza" data-produto="Ervas e banhos" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><g fill="none" stroke="#3f8f4a" stroke-width="4"><path d="M58 84C56 56 40 34 26 22M60 84C60 50 62 26 66 8M62 84c4-26 18-44 34-54"/></g><g fill="#63b35c"><ellipse cx="28" cy="34" rx="13" ry="6" transform="rotate(-20 28 34)"/><ellipse cx="46" cy="32" rx="12" ry="6" transform="rotate(70 46 32)"/><ellipse cx="38" cy="54" rx="13" ry="6" transform="rotate(-10 38 54)"/><ellipse cx="54" cy="22" rx="13" ry="6" transform="rotate(30 54 22)"/><ellipse cx="76" cy="26" rx="13" ry="6" transform="rotate(-35 76 26)"/><ellipse cx="70" cy="46" rx="12" ry="6" transform="rotate(-30 70 46)"/><ellipse cx="94" cy="44" rx="13" ry="6" transform="rotate(10 94 44)"/><ellipse cx="82" cy="60" rx="12" ry="6" transform="rotate(5 82 60)"/><ellipse cx="50" cy="66" rx="12" ry="6" transform="rotate(20 50 66)"/></g><path fill="#c98a4b" d="M46 80h28l10 40H36z"/><path fill="#8c5628" d="M44 78h32v9H44z"/></svg>
+          <h3>Ervas e banhos</h3><p>Arruda, guiné, boldo, alecrim</p></a>
+        <a class="prod" data-p="firmeza gira" data-produto="Defumação" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="none" stroke="#cfc4c6" stroke-width="5" stroke-linecap="round" opacity=".7" d="M52 52c-12-12 10-18 0-32M68 52c12-14-8-22 4-44"/><path fill="#b5532a" d="M26 62h68c0 22-12 32-24 36l6 22H44l6-22c-12-4-24-14-24-36z"/><path fill="#ff8a2b" d="M34 62c6-8 14-4 18-8 6-4 12 2 18 0 6-1 12 2 16 8z"/><path fill="#7d3115" d="M24 60h72v8H24z"/><circle cx="46" cy="82" r="4" fill="#3b1108"/><circle cx="60" cy="84" r="4" fill="#3b1108"/><circle cx="74" cy="82" r="4" fill="#3b1108"/></svg>
+          <h3>Defumação</h3><p>Turíbulo, carvão e resinas</p></a>
+        <a class="prod" data-p="altar" data-produto="Imagem" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="#58aee6" d="M60 22c18 0 22 20 22 40l12 48H26l12-48c0-20 4-40 22-40z"/><path fill="#d9effc" d="M60 48c10 0 12 10 13 22l8 40H39l8-40c1-12 3-22 13-22z"/><circle cx="60" cy="36" r="11" fill="#7b4a30"/><path fill="#1c1218" d="M48 40c-2-18 4-22 12-22s14 4 12 22c-2-8-6-10-12-10s-10 2-12 10z"/><path fill="#ffd25e" d="M48 22l4-12 8 7 8-7 4 12z"/><path fill="#2b5f8f" d="M18 108h84v12H18z"/></svg>
+          <h3>Imagens</h3><p>Orixás, caboclos e guias</p></a>
+        <a class="prod" data-p="corpo gira" data-produto="Roupa de ritual" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="none" stroke="#c98a4b" stroke-width="4" d="M60 16V8c0-5 8-4 7 1"/><path fill="#f7f4ee" d="M44 16h32l26 18-10 18-12-6 14 74H26l14-74-12 6-10-18z"/><path fill="none" stroke="#b9c7d6" stroke-width="3" stroke-dasharray="5 4" d="M32 98c18 6 38 6 56 0M30 110c20 6 40 6 60 0M48 18c4 12 20 12 24 0"/></svg>
+          <h3>Roupas</h3><p>Saias, batas, calças e ojás</p></a>
+        <a class="prod" data-p="gira" data-produto="Atabaque ou instrumento" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="#a65a26" d="M32 18c-2 36 6 70 14 94h28c8-24 16-58 14-94z"/><path fill="#7c3d15" d="M44 24h6l4 88h-6zM70 24h6l-4 88h-6z"/><path fill="none" stroke="#f0dfbb" stroke-width="3" d="M33 24l10 34 10-34 8 34 8-34 9 34 9-34"/><path fill="none" stroke="#d9dde2" stroke-width="5" d="M36 60h48"/><ellipse cx="60" cy="18" rx="29" ry="9" fill="#f0dfbb"/><path fill="#5a2a0c" d="M42 110h36v10H42z"/></svg>
+          <h3>Atabaques</h3><p>Rum, rumpi, lé, agogô e adjá</p></a>
+        <a class="prod" data-p="altar firmeza" data-produto="Louça ou alguidar" href="#pedido">
+          <svg viewBox="0 0 120 120" aria-hidden="true"><path fill="#f7f4ee" d="M44 24h26l-2 10c14 4 18 14 18 22H30c0-8 4-18 16-22z"/><path fill="none" stroke="#f7f4ee" stroke-width="5" d="M72 32c16-4 20 12 10 20"/><path fill="none" stroke="#2f6fd0" stroke-width="3" d="M34 48h46"/><path fill="#c0602f" d="M12 66h96c-4 30-18 46-30 54H42C30 112 16 96 12 66z"/><path fill="#8d3c17" d="M10 60h100v10H10z"/></svg>
+          <h3>Louças e alguidares</h3><p>Barro, quartinhas e ágata</p></a>
+      </div>
+      <p class="nota">Não achou? Temos também pembas, fitas, búzios e palha da costa. Pergunte pelo <a class="js-wa" data-origem="prateleira" data-msg="Olá! Procuro um item que não vi no site:" href="#pedido">WhatsApp</a>.</p>
+    </div>
+  </section>
+
+  <section class="brasa" id="guia" data-vela="exu">
+    <div class="wrap duas">
+      <div>
+        <h2>Monte a sua guia</h2>
+        <p class="lead">Escolha a tradição e para quem é. As contas mudam de cor na hora.</p>
+        <div class="chips" role="group" aria-label="Tradição">
+          <button type="button" class="chip trad" data-t="u" aria-pressed="true">Umbanda</button>
+          <button type="button" class="chip trad" data-t="c" aria-pressed="false">Candomblé Ketu</button>
+        </div>
+        <div class="santos" id="santos" role="group" aria-label="Para quem é a guia"></div>
+        <p class="aviso">As cores variam de uma casa para outra. Vale sempre o que a sua mãe ou o seu pai de santo orientar.</p>
+      </div>
+      <div class="fio">
+        <svg id="colar" viewBox="-40 -18 500 500" role="img" aria-labelledby="fio-nome"></svg>
+        <p aria-live="polite"><strong id="fio-nome"></strong><span id="fio-cor"></span></p>
+        <a class="btn btn-p" id="pedir-guia" href="#pedido">Pedir esta guia</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="madrugada" id="conversa" data-vela="almas">
+    <div class="wrap duas inverte">
+      <figure>
+        <div class="vitrine" data-entidade="preto-velho"></div>
+        <figcaption><strong>Adorei as almas!</strong> Os Pretos Velhos trazem a memória e a sabedoria dos negros escravizados no Brasil.</figcaption>
+      </figure>
+      <div>
+        <h2>Senta, toma um café e conta o que precisa</h2>
+        <p class="lead">Preto Velho ensina que conselho bom vem sem pressa. É assim que a gente gosta de atender.</p>
+        <ul class="lista">
+          <li><strong>Recebeu uma lista do terreiro?</strong> Mande a foto. Separamos tudo e avisamos se faltar algo.</li>
+          <li><strong>É a sua primeira vez?</strong> Explicamos para que serve cada item, sem julgamento.</li>
+          <li><strong>É para presente?</strong> Conte para quem é, e ajudamos a escolher com respeito.</li>
+        </ul>
+        <a class="btn btn-p js-wa" data-origem="conversa" data-msg="Olá! Tenho uma lista do terreiro e quero enviar a foto." href="#pedido">Enviar minha lista</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dia" id="sexta" data-vela="branca">
+    <div class="wrap duas">
+      <div>
+        <h2>Sexta-feira é dia de vestir branco</h2>
+        <p class="lead">O costume é uma homenagem a Oxalá, o orixá da criação e da paz. Para a sexta dele, temos:</p>
+        <dl class="branco">
+          <div><dt>Roupa branca</dt><dd>Batas, saias e ojás, do simples ao bordado.</dd></div>
+          <div><dt>Boldo</dt><dd>A erva também conhecida como tapete-de-oxalá.</dd></div>
+          <div><dt>Vela branca</dt><dd>De palito ou de sete dias.</dd></div>
+          <div><dt>Louça branca</dt><dd>Tigela, quartinha e prato.</dd></div>
+        </dl>
+        <a class="btn btn-p" data-produto="Roupa de ritual" data-detalhe="Roupa branca para sexta-feira" href="#pedido">Pedir roupa branca</a>
+      </div>
+      <figure>
+        <div class="vitrine" data-entidade="oxala"></div>
+        <figcaption><strong>Epa Babá!</strong> Oxalá se apoia no opaxorô, o cajado que é um dos seus símbolos.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="claro" id="pedido" data-vela="branca">
+    <div class="wrap duas pedido">
+      <div>
+        <h2>Faça o seu pedido</h2>
+        <p class="lead">A mensagem fica pronta aqui e abre no seu WhatsApp. A loja responde com preço e prazo antes de você confirmar.</p>
+        <p class="previa"><b>Sua mensagem</b><span id="previa"></span></p>
+      </div>
+      <form id="form">
+        <div><label for="produto">O que você procura?</label>
+          <select id="produto" name="produto"><option>Velas</option><option>Guia ou fio de contas</option><option>Ervas e banhos</option><option>Defumação</option><option>Imagem</option><option>Roupa de ritual</option><option>Atabaque ou instrumento</option><option>Louça ou alguidar</option><option>Lista do terreiro</option></select></div>
+        <div><label for="detalhe">Cor, tamanho ou quantidade</label><input id="detalhe" name="detalhe" type="text" maxlength="120" autocomplete="off"></div>
+        <div><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="given-name" maxlength="40"></div>
+        <fieldset>
+          <legend>Como prefere receber?</legend>
+          <div class="opcoes">
+            <label><input type="radio" name="receber" value="retirar na loja" checked><span>Retirar na loja</span></label>
+            <label><input type="radio" name="receber" value="receber em casa"><span>Receber em casa</span></label>
+          </div>
+        </fieldset>
+        <button class="btn btn-p" type="submit">Enviar pelo WhatsApp</button>
+        <p class="nota">O site não guarda nada do que você escreve aqui.</p>
+      </form>
+    </div>
+  </section>
+
+  <section class="claro" id="duvidas" data-vela="branca">
+    <div class="wrap">
+      <h2>Pode perguntar</h2>
+      <div class="faq">
+        <details><summary>A guia já vem consagrada?</summary><p>Não. Ela sai da loja como peça montada. A preparação é feita na sua casa religiosa, por quem tem fundamento para isso.</p></details>
+        <details><summary>Não sou da religião. Posso comprar?</summary><p>Pode. Só pedimos respeito: guias e outros itens de uso ritual têm significado para quem é de axé. Se tiver dúvida, pergunte antes.</p></details>
+        <details><summary>Exu é o diabo?</summary><p>Não. Essa associação veio do olhar cristão sobre as religiões africanas. No Candomblé, Exu é o orixá da comunicação e dos caminhos. Na Umbanda, os Exus são entidades guardiãs que trabalham na proteção.</p></details>
+        <details><summary>Os banhos de ervas tratam doenças?</summary><p>Não substituem médico nem remédio. São de uso religioso. Não beba, e evite se tiver alergia ou pele sensível.</p></details>
+        <details><summary>Como acender velas com segurança?</summary><p>Use um prato ou castiçal firme, longe de cortinas, crianças e animais, e não deixe a chama sozinha. Na mata, não acenda fogo e recolha o que não for da natureza.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="madrugada" id="contato" data-vela="branca">
+  <div class="wrap">
+    <div class="rodape">
+      <div>
+        <h2>A casa está aberta</h2>
+        <a class="btn btn-p js-wa" data-origem="rodape" href="#pedido">Chamar no WhatsApp</a>
+      </div>
+      <dl class="dados">
+        <div><dt>Endereço</dt><dd>Rua Exemplo, 123, Bairro, Cidade</dd></div>
+        <div><dt>Horário</dt><dd>Segunda a sábado, das 9h às 18h</dd></div>
+        <div><dt>WhatsApp</dt><dd><a class="js-wa" data-origem="contato" href="#pedido">(00) 00000-0000</a></dd></div>
+      </dl>
+    </div>
+    <p class="respeito">Intolerância religiosa é crime. Para denunciar, ligue para o Disque 100.</p>
+    <div class="legal">
+      <span>© <span id="ano">2026</span> Casa Pemba</span>
+      <button id="apagar" type="button">Apagar a vela</button>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+<script src="assets/js/vela.js"></script>
+<script src="assets/js/entidades.js"></script>
+</body>
+</html>
